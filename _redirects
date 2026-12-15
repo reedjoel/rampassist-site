@@ -1,0 +1,29 @@
+# rampassist.ai -> asktraci.ai
+
+# Posts that now live on asktraci.ai: straight to the matching post (permanent).
+/blog/industrial-ai-cybersecurity/   https://asktraci.ai/blog/industrial-ai-cybersecurity   301
+/blog/industrial-ai-cybersecurity    https://asktraci.ai/blog/industrial-ai-cybersecurity   301
+/blog/ramp-ai-mcconway-torley/       https://asktraci.ai/blog/downtime-audit-results        301
+/blog/ramp-ai-mcconway-torley        https://asktraci.ai/blog/downtime-audit-results        301
+/blog/brent-bregar-playbook/         https://asktraci.ai/blog/brent-bregar-troubleshooting  301
+/blog/brent-bregar-playbook          https://asktraci.ai/blog/brent-bregar-troubleshooting  301
+
+# Posts rewritten for TRACI in a second batch.
+/blog/finding-the-ghost-in-your-machine/                               https://asktraci.ai/blog/finding-the-ghost-in-your-machine  301
+/blog/finding-the-ghost-in-your-machine                                https://asktraci.ai/blog/finding-the-ghost-in-your-machine  301
+/blog/meet-praveen/                                                    https://asktraci.ai/blog/meet-praveen  301
+/blog/meet-praveen                                                     https://asktraci.ai/blog/meet-praveen  301
+/blog/what-nists-study-of-US-manufacturers-shows-about-reactive-work/  https://asktraci.ai/blog/reactive-maintenance-nist-study  301
+/blog/what-nists-study-of-US-manufacturers-shows-about-reactive-work   https://asktraci.ai/blog/reactive-maintenance-nist-study  301
+/blog/what-plants-gaining-real-value-from-ai-have-in-common/           https://asktraci.ai/blog/what-plants-getting-real-value-from-ai-have-in-common  301
+/blog/what-plants-gaining-real-value-from-ai-have-in-common            https://asktraci.ai/blog/what-plants-getting-real-value-from-ai-have-in-common  301
+
+# Blog index
+/blog/                               https://asktraci.ai/blog/                              301
+/blog                                https://asktraci.ai/blog/                              301
+
+# No catch-all on purpose. The homepage and any other old address show
+# the "RAMP AI is now TRACI" notice in index.html, which forwards to
+# asktraci.ai after 10 seconds. Keep only index.html and this file in
+# the repo, with no 404.html, so Cloudflare Pages serves the notice
+# for every unknown path.
